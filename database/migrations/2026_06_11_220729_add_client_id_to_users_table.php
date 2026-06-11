@@ -6,27 +6,22 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
         Schema::table('users', function (Blueprint $table) {
-            $table->foreignId('current_team_id')
-                ->nullable()
-                ->after('password')
-                ->constrained('teams')
-                ->nullOnDelete();
+            $table->foreignId('client_id')->nullable()->constrained('clients')->cascadeOnDelete();
+            $table->dropUnique('users_email_unique');
+            $table->unique(['email', 'client_id']);
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
         Schema::table('users', function (Blueprint $table) {
-            $table->dropConstrainedForeignId('current_team_id');
+            $table->dropUnique(['email', 'client_id']);
+            $table->unique('email');
+            $table->dropForeign(['client_id']);
+            $table->dropColumn('client_id');
         });
     }
 };

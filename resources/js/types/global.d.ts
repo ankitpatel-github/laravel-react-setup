@@ -1,5 +1,4 @@
 import type { Auth } from '@/types/auth';
-import type { Team } from '@/types/teams';
 
 declare module 'react' {
     // eslint-disable-next-line @typescript-eslint/no-unused-vars
@@ -8,14 +7,19 @@ declare module 'react' {
     }
 }
 
+export type Client = {
+    id: number;
+    name: string;
+    slug: string;
+};
+
 declare module '@inertiajs/core' {
     export interface InertiaConfig {
         sharedPageProps: {
             name: string;
             auth: Auth;
+            client: Client | null;
             sidebarOpen: boolean;
-            currentTeam: Team | null;
-            teams: Team[];
             [key: string]: unknown;
         };
     }

@@ -1,75 +1,76 @@
-# Graph Report - /Users/ankitpatel/Sites/LaravelReact  (2026-06-11)
+# Graph Report - .  (2026-06-11)
 
 ## Corpus Check
-- Large corpus: 248 files · ~62,669 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder, or use --no-semantic to run AST-only.
+- 195 files · ~44,334 words
+- Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 759 nodes · 729 edges · 185 communities detected
-- Extraction: 81% EXTRACTED · 19% INFERRED · 0% AMBIGUOUS · INFERRED: 140 edges (avg confidence: 0.8)
+- 545 nodes · 432 edges · 166 communities detected
+- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 43 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Team Management|Team Management]]
-- [[_COMMUNITY_Database Migrations|Database Migrations]]
-- [[_COMMUNITY_Inertia & Profile|Inertia & Profile]]
-- [[_COMMUNITY_UI Components|UI Components]]
-- [[_COMMUNITY_User Registration|User Registration]]
-- [[_COMMUNITY_Team Invitations|Team Invitations]]
-- [[_COMMUNITY_Documentation & Guidelines|Documentation & Guidelines]]
-- [[_COMMUNITY_CRUD Controllers|CRUD Controllers]]
-- [[_COMMUNITY_Migration Files|Migration Files]]
-- [[_COMMUNITY_Auth Responses|Auth Responses]]
-- [[_COMMUNITY_Sidebar Navigation|Sidebar Navigation]]
-- [[_COMMUNITY_Theme & Appearance|Theme & Appearance]]
-- [[_COMMUNITY_Team Validation|Team Validation]]
-- [[_COMMUNITY_Resource Controllers|Resource Controllers]]
-- [[_COMMUNITY_URL Parameters|URL Parameters]]
-- [[_COMMUNITY_Form Components|Form Components]]
-- [[_COMMUNITY_Api Resource Routes|Api Resource Routes]]
-- [[_COMMUNITY_Middlewares|Middlewares]]
-- [[_COMMUNITY_Policies & Gates|Policies & Gates]]
-- [[_COMMUNITY_Observers|Observers]]
-- [[_COMMUNITY_Notifications|Notifications]]
-- [[_COMMUNITY_Mailables|Mailables]]
-- [[_COMMUNITY_Jobs|Jobs]]
-- [[_COMMUNITY_Events & Listeners|Events & Listeners]]
-- [[_COMMUNITY_Commands|Commands]]
-- [[_COMMUNITY_Exceptions|Exceptions]]
-- [[_COMMUNITY_Providers|Providers]]
-- [[_COMMUNITY_Factories|Factories]]
-- [[_COMMUNITY_Seeders|Seeders]]
-- [[_COMMUNITY_Tests|Tests]]
-- [[_COMMUNITY_Config Files|Config Files]]
-- [[_COMMUNITY_Routes Definition|Routes Definition]]
-- [[_COMMUNITY_Vite & Build|Vite & Build]]
-- [[_COMMUNITY_CSS & Styles|CSS & Styles]]
-- [[_COMMUNITY_TypeScript Types|TypeScript Types]]
-- [[_COMMUNITY_React Hooks|React Hooks]]
-- [[_COMMUNITY_Inertia Pages|Inertia Pages]]
-- [[_COMMUNITY_Layouts|Layouts]]
-- [[_COMMUNITY_Auth Pages|Auth Pages]]
-- [[_COMMUNITY_Dashboard|Dashboard]]
-- [[_COMMUNITY_Settings|Settings]]
-- [[_COMMUNITY_API Requests|API Requests]]
-- [[_COMMUNITY_Form Requests|Form Requests]]
-- [[_COMMUNITY_Validation Rules|Validation Rules]]
-- [[_COMMUNITY_Service Providers|Service Providers]]
-- [[_COMMUNITY_Blade Templates|Blade Templates]]
-- [[_COMMUNITY_View Composers|View Composers]]
-- [[_COMMUNITY_Test Feature|Test Feature]]
-- [[_COMMUNITY_Test Unit|Test Unit]]
-- [[_COMMUNITY_Test Browser|Test Browser]]
-- [[_COMMUNITY_Channels|Channels]]
-- [[_COMMUNITY_Broadcasting|Broadcasting]]
-- [[_COMMUNITY_Cache|Cache]]
-- [[_COMMUNITY_Collections|Collections]]
-- [[_COMMUNITY_Encryption|Encryption]]
-- [[_COMMUNITY_Hashing|Hashing]]
-- [[_COMMUNITY_Logging|Logging]]
-- [[_COMMUNITY_Mail|Mail]]
-- [[_COMMUNITY_Queue|Queue]]
-- [[_COMMUNITY_Session|Session]]
-- [[_COMMUNITY_Storage|Storage]]
+- [[_COMMUNITY_Community 0|Community 0]]
+- [[_COMMUNITY_Community 1|Community 1]]
+- [[_COMMUNITY_Community 2|Community 2]]
+- [[_COMMUNITY_Community 3|Community 3]]
+- [[_COMMUNITY_Community 4|Community 4]]
+- [[_COMMUNITY_Community 5|Community 5]]
+- [[_COMMUNITY_Community 6|Community 6]]
+- [[_COMMUNITY_Community 7|Community 7]]
+- [[_COMMUNITY_Community 8|Community 8]]
+- [[_COMMUNITY_Community 9|Community 9]]
+- [[_COMMUNITY_Community 10|Community 10]]
+- [[_COMMUNITY_Community 11|Community 11]]
+- [[_COMMUNITY_Community 12|Community 12]]
+- [[_COMMUNITY_Community 13|Community 13]]
+- [[_COMMUNITY_Community 14|Community 14]]
+- [[_COMMUNITY_Community 15|Community 15]]
+- [[_COMMUNITY_Community 16|Community 16]]
+- [[_COMMUNITY_Community 17|Community 17]]
+- [[_COMMUNITY_Community 18|Community 18]]
+- [[_COMMUNITY_Community 19|Community 19]]
+- [[_COMMUNITY_Community 20|Community 20]]
+- [[_COMMUNITY_Community 21|Community 21]]
+- [[_COMMUNITY_Community 22|Community 22]]
+- [[_COMMUNITY_Community 23|Community 23]]
+- [[_COMMUNITY_Community 24|Community 24]]
+- [[_COMMUNITY_Community 25|Community 25]]
+- [[_COMMUNITY_Community 26|Community 26]]
+- [[_COMMUNITY_Community 27|Community 27]]
+- [[_COMMUNITY_Community 28|Community 28]]
+- [[_COMMUNITY_Community 29|Community 29]]
+- [[_COMMUNITY_Community 30|Community 30]]
+- [[_COMMUNITY_Community 31|Community 31]]
+- [[_COMMUNITY_Community 32|Community 32]]
+- [[_COMMUNITY_Community 33|Community 33]]
+- [[_COMMUNITY_Community 34|Community 34]]
+- [[_COMMUNITY_Community 35|Community 35]]
+- [[_COMMUNITY_Community 36|Community 36]]
+- [[_COMMUNITY_Community 37|Community 37]]
+- [[_COMMUNITY_Community 38|Community 38]]
+- [[_COMMUNITY_Community 39|Community 39]]
+- [[_COMMUNITY_Community 40|Community 40]]
+- [[_COMMUNITY_Community 41|Community 41]]
+- [[_COMMUNITY_Community 42|Community 42]]
+- [[_COMMUNITY_Community 43|Community 43]]
+- [[_COMMUNITY_Community 44|Community 44]]
+- [[_COMMUNITY_Community 45|Community 45]]
+- [[_COMMUNITY_Community 46|Community 46]]
+- [[_COMMUNITY_Community 47|Community 47]]
+- [[_COMMUNITY_Community 48|Community 48]]
+- [[_COMMUNITY_Community 49|Community 49]]
+- [[_COMMUNITY_Community 50|Community 50]]
+- [[_COMMUNITY_Community 51|Community 51]]
+- [[_COMMUNITY_Community 52|Community 52]]
+- [[_COMMUNITY_Community 53|Community 53]]
+- [[_COMMUNITY_Community 54|Community 54]]
+- [[_COMMUNITY_Community 55|Community 55]]
+- [[_COMMUNITY_Community 56|Community 56]]
+- [[_COMMUNITY_Community 57|Community 57]]
+- [[_COMMUNITY_Community 58|Community 58]]
+- [[_COMMUNITY_Community 59|Community 59]]
+- [[_COMMUNITY_Community 60|Community 60]]
 - [[_COMMUNITY_Community 61|Community 61]]
 - [[_COMMUNITY_Community 62|Community 62]]
 - [[_COMMUNITY_Community 63|Community 63]]
@@ -175,49 +176,30 @@
 - [[_COMMUNITY_Community 163|Community 163]]
 - [[_COMMUNITY_Community 164|Community 164]]
 - [[_COMMUNITY_Community 165|Community 165]]
-- [[_COMMUNITY_Community 166|Community 166]]
-- [[_COMMUNITY_Community 167|Community 167]]
-- [[_COMMUNITY_Community 168|Community 168]]
-- [[_COMMUNITY_Community 169|Community 169]]
-- [[_COMMUNITY_Community 170|Community 170]]
-- [[_COMMUNITY_Community 171|Community 171]]
-- [[_COMMUNITY_Community 172|Community 172]]
-- [[_COMMUNITY_Community 173|Community 173]]
-- [[_COMMUNITY_Community 174|Community 174]]
-- [[_COMMUNITY_Community 175|Community 175]]
-- [[_COMMUNITY_Community 176|Community 176]]
-- [[_COMMUNITY_Community 177|Community 177]]
-- [[_COMMUNITY_Community 178|Community 178]]
-- [[_COMMUNITY_Community 179|Community 179]]
-- [[_COMMUNITY_Community 180|Community 180]]
-- [[_COMMUNITY_Community 181|Community 181]]
-- [[_COMMUNITY_Community 182|Community 182]]
-- [[_COMMUNITY_Community 183|Community 183]]
-- [[_COMMUNITY_Community 184|Community 184]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `TeamInvitation` - 16 edges
-2. `teamRole()` - 12 edges
-3. `TeamPolicy` - 11 edges
-4. `hasTeamPermission()` - 9 edges
-5. `switchTeam()` - 9 edges
-6. `Team` - 8 edges
-7. `FortifyServiceProvider` - 7 edges
-8. `redirectPathForCurrentTeam()` - 7 edges
-9. `TeamController` - 7 edges
-10. `belongsToTeam()` - 6 edges
+1. `User` - 13 edges
+2. `Client` - 12 edges
+3. `FortifyServiceProvider` - 8 edges
+4. `profileRules()` - 6 edges
+5. `Laravel React Application` - 6 edges
+6. `UserFactory` - 5 edges
+7. `initializeTheme()` - 5 edges
+8. `index()` - 5 edges
+9. `AppServiceProvider` - 4 edges
+10. `ProfileController` - 4 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `up()` --calls--> `String()`  [INFERRED]
-  /Users/ankitpatel/Sites/LaravelReact/database/migrations/2026_01_27_000001_create_teams_table.php → /Users/ankitpatel/Sites/LaravelReact/resources/js/components/create-team-modal.tsx
-- `currentTeam()` --calls--> `personalTeam()`  [INFERRED]
-  /Users/ankitpatel/Sites/LaravelReact/app/Http/Responses/Concerns/RedirectsToCurrentTeam.php → /Users/ankitpatel/Sites/LaravelReact/app/Concerns/HasTeams.php
-- `switchTeam()` --calls--> `update()`  [INFERRED]
-  /Users/ankitpatel/Sites/LaravelReact/app/Concerns/HasTeams.php → /Users/ankitpatel/Sites/LaravelReact/resources/js/routes/teams/members/index.ts
-- `switchTeam()` --calls--> `switchMethod()`  [INFERRED]
-  /Users/ankitpatel/Sites/LaravelReact/resources/js/components/team-switcher.tsx → /Users/ankitpatel/Sites/LaravelReact/resources/js/routes/teams/index.ts
-- `Apple Touch Icon (Laravel Logo)` --semantically_similar_to--> `Favicon SVG (Laravel Logo)`  [INFERRED] [semantically similar]
-  public/apple-touch-icon.png → public/favicon.svg
+- `NavUser()` --calls--> `useSidebar()`  [INFERRED]
+  resources/js/components/nav-user.tsx → /Users/ankitpatel/Sites/LaravelReact/resources/js/components/ui/sidebar.tsx
+- `NavUser()` --calls--> `useIsMobile()`  [INFERRED]
+  resources/js/components/nav-user.tsx → /Users/ankitpatel/Sites/LaravelReact/resources/js/hooks/use-mobile.tsx
+- `up()` --calls--> `index()`  [INFERRED]
+  /Users/ankitpatel/Sites/LaravelReact/database/migrations/0001_01_01_000000_create_users_table.php → /Users/ankitpatel/Sites/LaravelReact/resources/js/actions/Laravel/Passkeys/Http/Controllers/PasskeyLoginController.ts
+- `up()` --calls--> `index()`  [INFERRED]
+  /Users/ankitpatel/Sites/LaravelReact/database/migrations/0001_01_01_000001_create_cache_table.php → /Users/ankitpatel/Sites/LaravelReact/resources/js/actions/Laravel/Passkeys/Http/Controllers/PasskeyLoginController.ts
+- `up()` --calls--> `index()`  [INFERRED]
+  /Users/ankitpatel/Sites/LaravelReact/database/migrations/0001_01_01_000002_create_jobs_table.php → /Users/ankitpatel/Sites/LaravelReact/resources/js/actions/Laravel/Passkeys/Http/Controllers/PasskeyLoginController.ts
 
 ## Hyperedges (group relationships)
 - **Developer Workflow Tooling** — laravel_boost_mcp, artisan_cli_tooling, documentation_search_workflow, code_review_graph_mcp, graphify_knowledge_graph, skill_activation_workflow [EXTRACTED 1.00]
@@ -228,247 +210,247 @@
 
 ## Communities
 
-### Community 0 - "Team Management"
+### Community 0 - "Community 0"
 Cohesion: 0.06
-Nodes (23): EnsureTeamMembership, belongsToTeam(), fallbackTeam(), isCurrentTeam(), ownedTeams(), ownsTeam(), personalTeam(), switchTeam() (+15 more)
+Nodes (6): confirm(), confirmForm(), login(), loginForm(), store(), storeForm()
 
-### Community 1 - "Database Migrations"
-Cohesion: 0.05
-Nodes (10): up(), up(), CreateTeam, DatabaseSeeder, DeleteTeamRequest, Input(), TeamFactory, TeamInvitationFactory (+2 more)
-
-### Community 2 - "Inertia & Profile"
-Cohesion: 0.06
-Nodes (8): HandleInertiaRequests, passkeys(), Membership, ProfileController, RespondToTeamInvitationRequest, SecurityController, Select(), SetTeamUrlDefaults
-
-### Community 3 - "UI Components"
-Cohesion: 0.06
-Nodes (6): AppSidebar(), confirm(), confirmForm(), dashboard(), login(), loginForm()
-
-### Community 4 - "User Registration"
+### Community 1 - "Community 1"
 Cohesion: 0.07
-Nodes (8): CreateNewUser, DashboardController(), ProfileUpdateRequest, emailRules(), nameRules(), profileRules(), TeamInvitation, ValidTeamInvitation
+Nodes (8): Client, ClientCreate, CreateNewUser, DatabaseSeeder, EnsureClientAccess, HandleInertiaRequests, ResolveClientFromSubdomain, create()
 
-### Community 5 - "Team Invitations"
+### Community 2 - "Community 2"
 Cohesion: 0.09
-Nodes (6): updateMemberRole(), HandleAppearance, hasTeamPermission(), handleDelete(), TeamInvitationController, TeamPolicy
+Nodes (5): passkeys(), ProfileController, SecurityController, Select(), User
 
-### Community 6 - "Documentation & Guidelines"
+### Community 3 - "Community 3"
 Cohesion: 0.12
 Nodes (19): Application Structure Discipline, Code Conventions, code-review-graph MCP Tools, Deployment via Laravel Cloud, Documentation Search Workflow, Graphify Knowledge Graph, Inertia SPA Framework, Inertia v3 Features (+11 more)
 
-### Community 7 - "CRUD Controllers"
-Cohesion: 0.2
-Nodes (8): destroy(), destroyForm(), edit(), editForm(), store(), storeForm(), update(), updateForm()
-
-### Community 8 - "Migration Files"
-Cohesion: 0.13
-Nodes (7): up(), up(), up(), up(), up(), String(), index()
-
-### Community 9 - "Auth Responses"
+### Community 4 - "Community 4"
 Cohesion: 0.12
-Nodes (7): LoginResponse, PasskeyLoginResponse, currentTeam(), redirectPathForCurrentTeam(), RegisterResponse, TwoFactorLoginResponse, VerifyEmailResponse
+Nodes (5): up(), up(), up(), up(), index()
 
-### Community 10 - "Sidebar Navigation"
+### Community 5 - "Community 5"
 Cohesion: 0.12
 Nodes (4): NavUser(), SidebarMenuButton(), useSidebar(), useIsMobile()
 
-### Community 11 - "Theme & Appearance"
-Cohesion: 0.21
+### Community 6 - "Community 6"
+Cohesion: 0.19
 Nodes (11): Toaster(), applyTheme(), getStoredAppearance(), handleSystemThemeChange(), initializeTheme(), isDarkMode(), mediaQuery(), prefersDark() (+3 more)
 
-### Community 12 - "Team Validation"
-Cohesion: 0.23
-Nodes (7): TeamName, assignable(), hasPermission(), isAtLeast(), label(), level(), permissions()
+### Community 7 - "Community 7"
+Cohesion: 0.27
+Nodes (2): FortifyServiceProvider, Input()
 
-### Community 13 - "Resource Controllers"
-Cohesion: 0.15
-Nodes (0): 
-
-### Community 14 - "URL Parameters"
+### Community 8 - "Community 8"
 Cohesion: 0.29
 Nodes (6): addNestedParams(), applyUrlDefaults(), clearParamFamily(), getValue(), queryParams(), urlDefaults()
 
-### Community 15 - "Form Components"
+### Community 9 - "Community 9"
 Cohesion: 0.2
 Nodes (0): 
 
-### Community 16 - "Api Resource Routes"
+### Community 10 - "Community 10"
 Cohesion: 0.22
 Nodes (0): 
 
-### Community 17 - "Middlewares"
-Cohesion: 0.22
-Nodes (0): 
+### Community 11 - "Community 11"
+Cohesion: 0.28
+Nodes (4): destroy(), destroyForm(), edit(), editForm()
 
-### Community 18 - "Policies & Gates"
+### Community 12 - "Community 12"
 Cohesion: 0.39
-Nodes (1): FortifyServiceProvider
+Nodes (4): ProfileUpdateRequest, emailRules(), nameRules(), profileRules()
 
-### Community 19 - "Observers"
-Cohesion: 0.29
-Nodes (4): accept(), decline(), acceptInvitation(), declineInvitation()
-
-### Community 20 - "Notifications"
+### Community 13 - "Community 13"
 Cohesion: 0.29
 Nodes (0): 
 
-### Community 21 - "Mailables"
+### Community 14 - "Community 14"
 Cohesion: 0.29
 Nodes (0): 
 
-### Community 22 - "Jobs"
+### Community 15 - "Community 15"
 Cohesion: 0.29
 Nodes (0): 
 
-### Community 23 - "Events & Listeners"
+### Community 16 - "Community 16"
 Cohesion: 0.29
 Nodes (0): 
 
-### Community 24 - "Commands"
+### Community 17 - "Community 17"
 Cohesion: 0.29
 Nodes (0): 
 
-### Community 25 - "Exceptions"
+### Community 18 - "Community 18"
+Cohesion: 0.29
+Nodes (0): 
+
+### Community 19 - "Community 19"
+Cohesion: 0.33
+Nodes (1): UserFactory
+
+### Community 20 - "Community 20"
 Cohesion: 0.33
 Nodes (0): 
 
-### Community 26 - "Providers"
+### Community 21 - "Community 21"
 Cohesion: 0.5
 Nodes (1): AppServiceProvider
 
-### Community 27 - "Factories"
+### Community 22 - "Community 22"
 Cohesion: 0.4
 Nodes (0): 
 
-### Community 28 - "Seeders"
+### Community 23 - "Community 23"
 Cohesion: 0.4
 Nodes (0): 
 
-### Community 29 - "Tests"
+### Community 24 - "Community 24"
 Cohesion: 0.4
 Nodes (0): 
 
-### Community 30 - "Config Files"
+### Community 25 - "Community 25"
 Cohesion: 0.4
 Nodes (0): 
 
-### Community 31 - "Routes Definition"
+### Community 26 - "Community 26"
 Cohesion: 0.4
 Nodes (0): 
 
-### Community 32 - "Vite & Build"
+### Community 27 - "Community 27"
 Cohesion: 0.4
 Nodes (0): 
 
-### Community 33 - "CSS & Styles"
-Cohesion: 0.4
-Nodes (0): 
-
-### Community 34 - "TypeScript Types"
-Cohesion: 0.4
-Nodes (0): 
-
-### Community 35 - "React Hooks"
-Cohesion: 0.4
-Nodes (0): 
-
-### Community 36 - "Inertia Pages"
+### Community 28 - "Community 28"
 Cohesion: 0.4
 Nodes (5): Artisan CLI Workflow, Eloquent API Resources Convention, Laravel Framework v13, Laravel Pint Code Formatter, PHP Coding Standards
 
-### Community 37 - "Layouts"
+### Community 29 - "Community 29"
 Cohesion: 0.4
 Nodes (5): Favicon SVG, Hexagonal Diamond Faceted Shape, Laravel Brand Logo, Laravel Brand Red #FF2D20, Website Identity Mark
 
-### Community 38 - "Auth Pages"
+### Community 30 - "Community 30"
 Cohesion: 0.5
 Nodes (0): 
 
-### Community 39 - "Dashboard"
-Cohesion: 0.5
-Nodes (0): 
-
-### Community 40 - "Settings"
-Cohesion: 0.5
-Nodes (0): 
-
-### Community 41 - "API Requests"
+### Community 31 - "Community 31"
 Cohesion: 0.5
 Nodes (2): useMobileNavigation(), UserMenuContent()
 
-### Community 42 - "Form Requests"
-Cohesion: 0.83
-Nodes (4): Laravel Brand Logo Mark, Application Branding Assets, Apple Touch Icon (Laravel Logo), Favicon SVG (Laravel Logo)
+### Community 32 - "Community 32"
+Cohesion: 0.5
+Nodes (0): 
 
-### Community 43 - "Validation Rules"
+### Community 33 - "Community 33"
+Cohesion: 0.5
+Nodes (0): 
+
+### Community 34 - "Community 34"
+Cohesion: 0.5
+Nodes (0): 
+
+### Community 35 - "Community 35"
 Cohesion: 0.67
-Nodes (1): User
+Nodes (0): 
 
-### Community 44 - "Service Providers"
+### Community 36 - "Community 36"
+Cohesion: 0.67
+Nodes (1): HandleAppearance
+
+### Community 37 - "Community 37"
 Cohesion: 0.67
 Nodes (1): ProfileDeleteRequest
 
-### Community 45 - "Blade Templates"
+### Community 38 - "Community 38"
 Cohesion: 0.67
 Nodes (1): TwoFactorAuthenticationRequest
 
-### Community 46 - "View Composers"
-Cohesion: 0.67
-Nodes (1): SaveTeamRequest
-
-### Community 47 - "Test Feature"
-Cohesion: 0.67
-Nodes (1): CreateTeamInvitationRequest
-
-### Community 48 - "Test Unit"
-Cohesion: 0.67
-Nodes (1): UserTeam
-
-### Community 49 - "Test Browser"
-Cohesion: 0.67
-Nodes (1): TeamPermissions
-
-### Community 50 - "Channels"
+### Community 39 - "Community 39"
 Cohesion: 0.67
 Nodes (0): 
 
-### Community 51 - "Broadcasting"
+### Community 40 - "Community 40"
 Cohesion: 0.67
 Nodes (0): 
 
-### Community 52 - "Cache"
+### Community 41 - "Community 41"
 Cohesion: 0.67
 Nodes (0): 
 
-### Community 53 - "Collections"
+### Community 42 - "Community 42"
 Cohesion: 0.67
 Nodes (0): 
 
-### Community 54 - "Encryption"
+### Community 43 - "Community 43"
 Cohesion: 0.67
 Nodes (0): 
 
-### Community 55 - "Hashing"
+### Community 44 - "Community 44"
 Cohesion: 0.67
 Nodes (0): 
 
-### Community 56 - "Logging"
+### Community 45 - "Community 45"
 Cohesion: 0.67
 Nodes (0): 
 
-### Community 57 - "Mail"
+### Community 46 - "Community 46"
 Cohesion: 0.67
 Nodes (0): 
 
-### Community 58 - "Queue"
+### Community 47 - "Community 47"
 Cohesion: 0.67
 Nodes (1): TestCase
 
-### Community 59 - "Session"
+### Community 48 - "Community 48"
+Cohesion: 1.0
+Nodes (3): Laravel Brand Logo Mark, Apple Touch Icon (Laravel Logo), Favicon SVG (Laravel Logo)
+
+### Community 49 - "Community 49"
+Cohesion: 0.67
+Nodes (0): 
+
+### Community 50 - "Community 50"
+Cohesion: 0.67
+Nodes (0): 
+
+### Community 51 - "Community 51"
+Cohesion: 0.67
+Nodes (1): ClientFactory
+
+### Community 52 - "Community 52"
 Cohesion: 1.0
 Nodes (1): Controller
 
-### Community 60 - "Storage"
+### Community 53 - "Community 53"
+Cohesion: 1.0
+Nodes (0): 
+
+### Community 54 - "Community 54"
+Cohesion: 1.0
+Nodes (0): 
+
+### Community 55 - "Community 55"
+Cohesion: 1.0
+Nodes (0): 
+
+### Community 56 - "Community 56"
+Cohesion: 1.0
+Nodes (0): 
+
+### Community 57 - "Community 57"
+Cohesion: 1.0
+Nodes (0): 
+
+### Community 58 - "Community 58"
+Cohesion: 1.0
+Nodes (0): 
+
+### Community 59 - "Community 59"
+Cohesion: 1.0
+Nodes (0): 
+
+### Community 60 - "Community 60"
 Cohesion: 1.0
 Nodes (0): 
 
@@ -590,7 +572,7 @@ Nodes (0):
 
 ### Community 90 - "Community 90"
 Cohesion: 1.0
-Nodes (0): 
+Nodes (1): Web Crawler Allow-All
 
 ### Community 91 - "Community 91"
 Cohesion: 1.0
@@ -634,7 +616,7 @@ Nodes (0):
 
 ### Community 101 - "Community 101"
 Cohesion: 1.0
-Nodes (1): Web Crawler Allow-All
+Nodes (0): 
 
 ### Community 102 - "Community 102"
 Cohesion: 1.0
@@ -892,352 +874,252 @@ Nodes (0):
 Cohesion: 1.0
 Nodes (0): 
 
-### Community 166 - "Community 166"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 167 - "Community 167"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 168 - "Community 168"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 169 - "Community 169"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 170 - "Community 170"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 171 - "Community 171"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 172 - "Community 172"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 173 - "Community 173"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 174 - "Community 174"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 175 - "Community 175"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 176 - "Community 176"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 177 - "Community 177"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 178 - "Community 178"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 179 - "Community 179"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 180 - "Community 180"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 181 - "Community 181"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 182 - "Community 182"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 183 - "Community 183"
-Cohesion: 1.0
-Nodes (0): 
-
-### Community 184 - "Community 184"
-Cohesion: 1.0
-Nodes (0): 
-
 ## Knowledge Gaps
 - **15 isolated node(s):** `Controller`, `Laravel Fortify Auth`, `Laravel Wayfinder`, `Laravel Pint Code Formatter`, `Code Conventions` (+10 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **Thin community `Session`** (2 nodes): `Controller`, `Controller.php`
+- **Thin community `Community 52`** (2 nodes): `Controller`, `Controller.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Storage`** (2 nodes): `generateUniqueTeamSlug()`, `GeneratesUniqueTeamSlugs.php`
+- **Thin community `Community 53`** (2 nodes): `withApp()`, `app.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 61`** (2 nodes): `withApp()`, `app.tsx`
+- **Thin community `Community 54`** (2 nodes): `AppLogo()`, `app-logo.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 62`** (2 nodes): `AppLogo()`, `app-logo.tsx`
+- **Thin community `Community 55`** (2 nodes): `AppContent()`, `app-content.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 63`** (2 nodes): `AppContent()`, `app-content.tsx`
+- **Thin community `Community 56`** (2 nodes): `handleDelete()`, `passkey-item.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 64`** (2 nodes): `cancelInvitation()`, `cancel-invitation-modal.tsx`
+- **Thin community `Community 57`** (2 nodes): `TextLink()`, `text-link.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 65`** (2 nodes): `TeamInvitationAlert()`, `team-invitation-alert.tsx`
+- **Thin community `Community 58`** (2 nodes): `AppSidebarHeader()`, `app-sidebar-header.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 66`** (2 nodes): `handleDelete()`, `passkey-item.tsx`
+- **Thin community `Community 59`** (2 nodes): `Heading()`, `heading.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 67`** (2 nodes): `TextLink()`, `text-link.tsx`
+- **Thin community `Community 60`** (2 nodes): `AppSidebar()`, `app-sidebar.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 68`** (2 nodes): `AppSidebarHeader()`, `app-sidebar-header.tsx`
+- **Thin community `Community 61`** (2 nodes): `InputError()`, `input-error.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 69`** (2 nodes): `Heading()`, `heading.tsx`
+- **Thin community `Community 62`** (2 nodes): `PasskeyRegistration()`, `passkey-register.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 70`** (2 nodes): `handleOpenChange()`, `delete-team-modal.tsx`
+- **Thin community `Community 63`** (2 nodes): `AlertError()`, `alert-error.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 71`** (2 nodes): `InputError()`, `input-error.tsx`
+- **Thin community `Community 64`** (2 nodes): `AppLogoIcon()`, `app-logo-icon.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 72`** (2 nodes): `PasskeyRegistration()`, `passkey-register.tsx`
+- **Thin community `Community 65`** (2 nodes): `AppShell()`, `app-shell.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 73`** (2 nodes): `removeMember()`, `remove-member-modal.tsx`
+- **Thin community `Community 66`** (2 nodes): `Icon()`, `icon.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 74`** (2 nodes): `handleOpenChange()`, `invite-member-modal.tsx`
+- **Thin community `Community 67`** (2 nodes): `Label()`, `label.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 75`** (2 nodes): `AlertError()`, `alert-error.tsx`
+- **Thin community `Community 68`** (2 nodes): `TooltipContent()`, `tooltip.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 76`** (2 nodes): `AppLogoIcon()`, `app-logo-icon.tsx`
+- **Thin community `Community 69`** (2 nodes): `Badge()`, `badge.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 77`** (2 nodes): `AppShell()`, `app-shell.tsx`
+- **Thin community `Community 70`** (2 nodes): `Separator()`, `separator.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 78`** (2 nodes): `Icon()`, `icon.tsx`
+- **Thin community `Community 71`** (2 nodes): `cn()`, `button.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 79`** (2 nodes): `TooltipContent()`, `tooltip.tsx`
+- **Thin community `Community 72`** (2 nodes): `PlaceholderPattern()`, `placeholder-pattern.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 80`** (2 nodes): `Badge()`, `badge.tsx`
+- **Thin community `Community 73`** (2 nodes): `Checkbox()`, `checkbox.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 81`** (2 nodes): `Separator()`, `separator.tsx`
+- **Thin community `Community 74`** (2 nodes): `Spinner()`, `spinner.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 82`** (2 nodes): `cn()`, `button.tsx`
+- **Thin community `Community 75`** (2 nodes): `Collapsible()`, `collapsible.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 83`** (2 nodes): `PlaceholderPattern()`, `placeholder-pattern.tsx`
+- **Thin community `Community 76`** (2 nodes): `Skeleton()`, `skeleton.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 84`** (2 nodes): `Checkbox()`, `checkbox.tsx`
+- **Thin community `Community 77`** (2 nodes): `AppLayout()`, `app-layout.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 85`** (2 nodes): `Spinner()`, `spinner.tsx`
+- **Thin community `Community 78`** (2 nodes): `AppHeaderLayout()`, `app-header-layout.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 86`** (2 nodes): `Collapsible()`, `collapsible.tsx`
+- **Thin community `Community 79`** (2 nodes): `AppSidebarLayout()`, `app-sidebar-layout.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 87`** (2 nodes): `Skeleton()`, `skeleton.tsx`
+- **Thin community `Community 80`** (2 nodes): `AuthCardLayout()`, `auth-card-layout.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 88`** (2 nodes): `AppLayout()`, `app-layout.tsx`
+- **Thin community `Community 81`** (2 nodes): `AuthSimpleLayout()`, `auth-simple-layout.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 89`** (2 nodes): `AppHeaderLayout()`, `app-header-layout.tsx`
+- **Thin community `Community 82`** (2 nodes): `AuthSplitLayout()`, `auth-split-layout.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 90`** (2 nodes): `AppSidebarLayout()`, `app-sidebar-layout.tsx`
+- **Thin community `Community 83`** (2 nodes): `useCurrentUrl()`, `use-current-url.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 91`** (2 nodes): `AuthCardLayout()`, `auth-card-layout.tsx`
+- **Thin community `Community 84`** (2 nodes): `useClipboard()`, `use-clipboard.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 92`** (2 nodes): `AuthSimpleLayout()`, `auth-simple-layout.tsx`
+- **Thin community `Community 85`** (2 nodes): `useInitials()`, `use-initials.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 93`** (2 nodes): `AuthSplitLayout()`, `auth-split-layout.tsx`
+- **Thin community `Community 86`** (2 nodes): `useTwoFactorAuth()`, `use-two-factor-auth.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 94`** (2 nodes): `useCurrentUrl()`, `use-current-url.ts`
+- **Thin community `Community 87`** (2 nodes): `Dashboard()`, `dashboard.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 95`** (2 nodes): `useClipboard()`, `use-clipboard.ts`
+- **Thin community `Community 88`** (2 nodes): `toggleRecoveryMode()`, `two-factor-challenge.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 96`** (2 nodes): `useInitials()`, `use-initials.tsx`
+- **Thin community `Community 89`** (2 nodes): `something()`, `Pest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 97`** (2 nodes): `useTwoFactorAuth()`, `use-two-factor-auth.ts`
+- **Thin community `Community 90`** (2 nodes): `robots.txt`, `Web Crawler Allow-All`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 98`** (2 nodes): `Dashboard()`, `dashboard.tsx`
+- **Thin community `Community 91`** (1 nodes): `eslint.config.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 99`** (2 nodes): `toggleRecoveryMode()`, `two-factor-challenge.tsx`
+- **Thin community `Community 92`** (1 nodes): `vite.config.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 100`** (2 nodes): `something()`, `Pest.php`
+- **Thin community `Community 93`** (1 nodes): `app.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 101`** (2 nodes): `robots.txt`, `Web Crawler Allow-All`
+- **Thin community `Community 94`** (1 nodes): `providers.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 102`** (1 nodes): `eslint.config.js`
+- **Thin community `Community 95`** (1 nodes): `services.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 103`** (1 nodes): `vite.config.ts`
+- **Thin community `Community 96`** (1 nodes): `packages.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 104`** (1 nodes): `app.php`
+- **Thin community `Community 97`** (1 nodes): `fortify.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 105`** (1 nodes): `providers.php`
+- **Thin community `Community 98`** (1 nodes): `auth.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 106`** (1 nodes): `services.php`
+- **Thin community `Community 99`** (1 nodes): `app.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 107`** (1 nodes): `packages.php`
+- **Thin community `Community 100`** (1 nodes): `mail.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 108`** (1 nodes): `TeamPermission.php`
+- **Thin community `Community 101`** (1 nodes): `services.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 109`** (1 nodes): `fortify.php`
+- **Thin community `Community 102`** (1 nodes): `database.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 110`** (1 nodes): `auth.php`
+- **Thin community `Community 103`** (1 nodes): `cache.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 111`** (1 nodes): `app.php`
+- **Thin community `Community 104`** (1 nodes): `session.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 112`** (1 nodes): `mail.php`
+- **Thin community `Community 105`** (1 nodes): `queue.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 113`** (1 nodes): `services.php`
+- **Thin community `Community 106`** (1 nodes): `inertia.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 114`** (1 nodes): `database.php`
+- **Thin community `Community 107`** (1 nodes): `logging.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 115`** (1 nodes): `cache.php`
+- **Thin community `Community 108`** (1 nodes): `filesystems.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 116`** (1 nodes): `session.php`
+- **Thin community `Community 109`** (1 nodes): `navigation.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 117`** (1 nodes): `queue.php`
+- **Thin community `Community 110`** (1 nodes): `vite-env.d.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 118`** (1 nodes): `inertia.php`
+- **Thin community `Community 111`** (1 nodes): `global.d.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 119`** (1 nodes): `logging.php`
+- **Thin community `Community 112`** (1 nodes): `ui.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 120`** (1 nodes): `filesystems.php`
+- **Thin community `Community 113`** (1 nodes): `index.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 121`** (1 nodes): `navigation.ts`
+- **Thin community `Community 114`** (1 nodes): `auth.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 122`** (1 nodes): `vite-env.d.ts`
+- **Thin community `Community 115`** (1 nodes): `user-info.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 123`** (1 nodes): `teams.ts`
+- **Thin community `Community 116`** (1 nodes): `passkey-verify.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 124`** (1 nodes): `global.d.ts`
+- **Thin community `Community 117`** (1 nodes): `nav-main.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 125`** (1 nodes): `ui.ts`
+- **Thin community `Community 118`** (1 nodes): `nav-footer.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 126`** (1 nodes): `index.ts`
+- **Thin community `Community 119`** (1 nodes): `breadcrumbs.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 127`** (1 nodes): `auth.ts`
+- **Thin community `Community 120`** (1 nodes): `two-factor-recovery-codes.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 128`** (1 nodes): `user-info.tsx`
+- **Thin community `Community 121`** (1 nodes): `delete-user.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 129`** (1 nodes): `passkey-verify.tsx`
+- **Thin community `Community 122`** (1 nodes): `appearance-tabs.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 130`** (1 nodes): `nav-main.tsx`
+- **Thin community `Community 123`** (1 nodes): `manage-two-factor.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 131`** (1 nodes): `nav-footer.tsx`
+- **Thin community `Community 124`** (1 nodes): `app-header.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 132`** (1 nodes): `breadcrumbs.tsx`
+- **Thin community `Community 125`** (1 nodes): `two-factor-setup-modal.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 133`** (1 nodes): `two-factor-recovery-codes.tsx`
+- **Thin community `Community 126`** (1 nodes): `input-otp.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 134`** (1 nodes): `delete-user.tsx`
+- **Thin community `Community 127`** (1 nodes): `toggle.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 135`** (1 nodes): `appearance-tabs.tsx`
+- **Thin community `Community 128`** (1 nodes): `auth-layout.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 136`** (1 nodes): `manage-two-factor.tsx`
+- **Thin community `Community 129`** (1 nodes): `layout.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 137`** (1 nodes): `app-header.tsx`
+- **Thin community `Community 130`** (1 nodes): `index.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 138`** (1 nodes): `two-factor-setup-modal.tsx`
+- **Thin community `Community 131`** (1 nodes): `index.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 139`** (1 nodes): `input-otp.tsx`
+- **Thin community `Community 132`** (1 nodes): `index.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 140`** (1 nodes): `toggle.tsx`
+- **Thin community `Community 133`** (1 nodes): `index.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 141`** (1 nodes): `auth-layout.tsx`
+- **Thin community `Community 134`** (1 nodes): `index.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 142`** (1 nodes): `layout.tsx`
+- **Thin community `Community 135`** (1 nodes): `index.ts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 136`** (1 nodes): `index.ts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 137`** (1 nodes): `index.ts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 138`** (1 nodes): `index.ts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 139`** (1 nodes): `index.ts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 140`** (1 nodes): `index.ts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 141`** (1 nodes): `index.ts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 142`** (1 nodes): `index.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 - **Thin community `Community 143`** (1 nodes): `index.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 144`** (1 nodes): `index.ts`
+- **Thin community `Community 144`** (1 nodes): `welcome.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 145`** (1 nodes): `index.ts`
+- **Thin community `Community 145`** (1 nodes): `profile.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 146`** (1 nodes): `index.ts`
+- **Thin community `Community 146`** (1 nodes): `appearance.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 147`** (1 nodes): `index.ts`
+- **Thin community `Community 147`** (1 nodes): `security.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 148`** (1 nodes): `index.ts`
+- **Thin community `Community 148`** (1 nodes): `login.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 149`** (1 nodes): `index.ts`
+- **Thin community `Community 149`** (1 nodes): `register.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 150`** (1 nodes): `index.ts`
+- **Thin community `Community 150`** (1 nodes): `verify-email.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 151`** (1 nodes): `index.ts`
+- **Thin community `Community 151`** (1 nodes): `app.blade.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 152`** (1 nodes): `index.ts`
+- **Thin community `Community 152`** (1 nodes): `ExampleTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 153`** (1 nodes): `index.ts`
+- **Thin community `Community 153`** (1 nodes): `ExampleTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 154`** (1 nodes): `index.ts`
+- **Thin community `Community 154`** (1 nodes): `DashboardTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 155`** (1 nodes): `index.ts`
+- **Thin community `Community 155`** (1 nodes): `SecurityTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 156`** (1 nodes): `index.ts`
+- **Thin community `Community 156`** (1 nodes): `ProfileUpdateTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 157`** (1 nodes): `index.ts`
+- **Thin community `Community 157`** (1 nodes): `EmailVerificationTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 158`** (1 nodes): `welcome.tsx`
+- **Thin community `Community 158`** (1 nodes): `TwoFactorChallengeTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 159`** (1 nodes): `profile.tsx`
+- **Thin community `Community 159`** (1 nodes): `RegistrationTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 160`** (1 nodes): `appearance.tsx`
+- **Thin community `Community 160`** (1 nodes): `VerificationNotificationTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 161`** (1 nodes): `security.tsx`
+- **Thin community `Community 161`** (1 nodes): `AuthenticationTest.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 162`** (1 nodes): `login.tsx`
+- **Thin community `Community 162`** (1 nodes): `index.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 163`** (1 nodes): `register.tsx`
+- **Thin community `Community 163`** (1 nodes): `settings.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 164`** (1 nodes): `verify-email.tsx`
+- **Thin community `Community 164`** (1 nodes): `console.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 165`** (1 nodes): `index.tsx`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 166`** (1 nodes): `app.blade.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 167`** (1 nodes): `ExampleTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 168`** (1 nodes): `ExampleTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 169`** (1 nodes): `DashboardTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 170`** (1 nodes): `SecurityTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 171`** (1 nodes): `ProfileUpdateTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 172`** (1 nodes): `EmailVerificationTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 173`** (1 nodes): `TwoFactorChallengeTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 174`** (1 nodes): `RegistrationTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 175`** (1 nodes): `VerificationNotificationTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 176`** (1 nodes): `AuthenticationTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 177`** (1 nodes): `TeamInvitationTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 178`** (1 nodes): `TeamMemberTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 179`** (1 nodes): `PruneExpiredTeamInvitationsTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 180`** (1 nodes): `TeamTest.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 181`** (1 nodes): `index.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 182`** (1 nodes): `settings.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 183`** (1 nodes): `console.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 184`** (1 nodes): `web.php`
+- **Thin community `Community 165`** (1 nodes): `web.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `update()` connect `CRUD Controllers` to `Team Management`, `Team Invitations`?**
-  _High betweenness centrality (0.042) - this node is a cross-community bridge._
-- **Why does `switchTeam()` connect `Team Management` to `Database Migrations`, `Team Invitations`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
-- **Why does `TeamInvitation` connect `User Registration` to `Team Management`, `Team Validation`?**
-  _High betweenness centrality (0.021) - this node is a cross-community bridge._
-- **Are the 2 inferred relationships involving `TeamInvitation` (e.g. with `.__invoke()` and `.validate()`) actually correct?**
-  _`TeamInvitation` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 5 inferred relationships involving `teamRole()` (e.g. with `.ensureTeamMemberHasRequiredRole()` and `.rules()`) actually correct?**
-  _`teamRole()` has 5 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 7 inferred relationships involving `hasTeamPermission()` (e.g. with `.update()` and `.addMember()`) actually correct?**
-  _`hasTeamPermission()` has 7 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 8 inferred relationships involving `switchTeam()` (e.g. with `.configure()` and `.handle()`) actually correct?**
-  _`switchTeam()` has 8 INFERRED edges - model-reasoned connections that need verification._
+- **Why does `User` connect `Community 2` to `Community 1`, `Community 12`, `Community 7`?**
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Why does `Client` connect `Community 1` to `Community 7`?**
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+- **Are the 10 inferred relationships involving `User` (e.g. with `.run()` and `.share()`) actually correct?**
+  _`User` has 10 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 8 inferred relationships involving `Client` (e.g. with `.run()` and `.configureAuthentication()`) actually correct?**
+  _`Client` has 8 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 2 inferred relationships involving `profileRules()` (e.g. with `.rules()` and `.create()`) actually correct?**
+  _`profileRules()` has 2 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `Controller`, `Laravel Fortify Auth`, `Laravel Wayfinder` to the rest of the system?**
+  _15 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `Community 0` be split into smaller, more focused modules?**
+  _Cohesion score 0.06 - nodes in this community are weakly interconnected._
