@@ -27,3 +27,7 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+/graphify-out/cost.json
+/graphify-out/cache/
+# Added by code-review-graph
+.code-review-graph/
