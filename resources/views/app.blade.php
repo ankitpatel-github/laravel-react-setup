@@ -37,7 +37,21 @@
         @fonts
 
         @viteReactRefresh
-        @vite(['resources/css/app.css', 'resources/js/app.tsx', "resources/js/pages/{$page['component']}.tsx"])
+        @php
+            $componentSegments = explode('/', (string) $page['component']);
+            $pageAssets = [];
+
+            if (count($componentSegments) > 1 && is_dir(base_path('modules/'.$componentSegments[0]))) {
+                foreach (['tsx', 'jsx'] as $extension) {
+                    $pageAssets[] = 'modules/'.$componentSegments[0].'/resources/js/Pages/'.implode('/', array_slice($componentSegments, 1)).'.'.$extension;
+                }
+            }
+
+            foreach (['tsx', 'jsx'] as $extension) {
+                $pageAssets[] = 'resources/js/pages/'.str_replace('.', '/', $page['component']).'.'.$extension;
+            }
+        @endphp
+        @vite(['resources/css/app.css', 'resources/js/app.tsx', ...collect($pageAssets)->filter(fn ($asset) => file_exists(base_path($asset)))->values()])
         <x-inertia::head>
             <title>{{ config('app.name', 'Laravel') }}</title>
         </x-inertia::head>
